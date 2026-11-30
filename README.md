@@ -16,7 +16,7 @@ A lightweight, concurrent HTTP/1.1 server built from scratch in Python using raw
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Deeptanshu-ray/codecrafters-http-server-python.git](https://github.com/Deeptanshu-ray/codecrafters-http-server-python.git)
+   git clone https://github.com/Deeptanshu-ray/codecrafters-http-server-python.git
    cd codecrafters-http-server-python
 2. **Start the server:**
    ```bash
